@@ -2,6 +2,8 @@
 
 namespace CodePros\BetterOptions;
 
+use CodePros\BetterOptions\Models\Observers\MenuOptionValueObserver;
+use Igniter\Cart\Models\MenuOptionValue;
 use Igniter\System\Classes\BaseExtension;
 
 /**
@@ -26,7 +28,7 @@ class Extension extends BaseExtension
      */
     public function boot(): void
     {
-
+        MenuOptionValue::observe(MenuOptionValueObserver::class);
     }
 
     /**
