@@ -19,7 +19,7 @@ class Extension extends BaseExtension
     public function register(): void
     {
 
-    }
+}
 
     /**
      * Boot method, called right before the request route.
