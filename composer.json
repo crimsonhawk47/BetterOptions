@@ -1,0 +1,27 @@
+{
+  "name": "codepros/betteroptions",
+  "type": "tastyigniter-package",
+  "description": "No description provided yet...",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "codepros"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "CodePros\\BetterOptions\\": "src/"
+    }
+  },
+  "extra": {
+    "tastyigniter-extension": {
+      "code": "codepros.betteroptions",
+      "name": "BetterOptions",
+      "icon": {
+        "class": "fa fa-plug",
+        "backgroundColor": "#000000",
+        "color": "#FFF"
+      }
+    }
+  }
+}
